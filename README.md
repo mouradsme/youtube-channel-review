@@ -43,6 +43,10 @@ Ask Claude things like:
 
 The script needs Python 3 and [`yt-dlp`](https://github.com/yt-dlp/yt-dlp) on your PATH. Node.js is optional but recent yt-dlp versions use it for caption downloads. Without the script, paste titles and a few transcripts and the skill does the comparison by reading.
 
+## Site
+
+The landing page lives in `docs/` (GitHub Pages). `python tools/build.py [base-url]` regenerates the policy explainers, `sitemap.xml`, `robots.txt` and `llms.txt`, and rewrites the canonical URLs, so switching to a custom domain is one command.
+
 ## Limits
 
 - YouTube's policy pages change; re-check the live pages and your Studio dashboard for dates and thresholds.

@@ -6,11 +6,64 @@
 <title>youtube-channel-review — A channel is judged whole</title>
 <meta name="description" content="A Claude skill that reviews a YouTube channel the way a monetization reviewer reads it: as one body of work. Risk rating, fix plan and appeal kit, with every claim labelled Official, Inferred or Unproven.">
 <meta name="theme-color" content="#efe9dc">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="mouradsme">
+<link rel="canonical" href="https://mouradsme.github.io/youtube-channel-review/">
+<meta property="og:site_name" content="youtube-channel-review">
 <meta property="og:title" content="youtube-channel-review — A channel is judged whole">
 <meta property="og:description" content="Audit a YouTube channel against YouTube's own monetization policies. Risk rating, fix plan, appeal kit.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://mouradsme.github.io/youtube-channel-review/">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://mouradsme.github.io/youtube-channel-review/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A channel is judged whole. A wall of near-identical video thumbnails with the repeated layouts outlined in red.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="youtube-channel-review — A channel is judged whole">
+<meta name="twitter:description" content="Audit a YouTube channel against YouTube's own monetization policies. Risk rating, fix plan, appeal kit.">
+<meta name="twitter:image" content="https://mouradsme.github.io/youtube-channel-review/og.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://mouradsme.github.io/youtube-channel-review/#website",
+      "url": "https://mouradsme.github.io/youtube-channel-review/",
+      "name": "youtube-channel-review",
+      "description": "A Claude skill that audits a YouTube channel against YouTube's monetization policies.",
+      "inLanguage": "en"
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://mouradsme.github.io/youtube-channel-review/#software",
+      "name": "youtube-channel-review",
+      "description": "A Claude skill that reviews a YouTube channel the way a monetization reviewer reads it, as one body of work. It scores four official policy areas, labels every claim Official, Inferred or Unproven, and produces a risk rating, a fix plan and an appeal kit.",
+      "codeRepository": "https://github.com/mouradsme/youtube-channel-review",
+      "url": "https://mouradsme.github.io/youtube-channel-review/",
+      "programmingLanguage": "Python",
+      "license": "https://opensource.org/licenses/MIT",
+      "version": "0.1.0",
+      "keywords": "YouTube, monetization, channel audit, inauthentic content, repetitive content, reused content, appeal, Claude skill",
+      "author": { "@type": "Person", "name": "mouradsme", "url": "https://github.com/mouradsme" },
+      "isPartOf": { "@id": "https://mouradsme.github.io/youtube-channel-review/#website" }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "What is the youtube-channel-review skill?", "acceptedAnswer": { "@type": "Answer", "text": "It is a free, open-source Claude skill that reviews a YouTube channel the way a monetization reviewer reads it, as one body of work. It scores four policy areas (generic or repetitive content, reused content, unsatisfying content, and AI personas on sensitive topics), labels every claim Official, Inferred or Unproven, and returns a risk rating, a fix plan and an appeal kit." } },
+        { "@type": "Question", "name": "What does YouTube mean by inauthentic content?", "acceptedAnswer": { "@type": "Answer", "text": "On 15 July 2025 YouTube renamed its repetitious content policy to inauthentic content, calling it a minor clarification that it covers content that is repetitive or mass-produced. YouTube's page describes it as content that looks made with a template, or that feels repetitive after several videos in a row from the same channel." } },
+        { "@type": "Question", "name": "Does YouTube judge monetization per video or per channel?", "acceptedAnswer": { "@type": "Answer", "text": "The monetization policies are framed at channel level. YouTube says reviewers cannot check every video and may focus on the channel's main theme, most-viewed and newest videos, share of watch time, metadata and About section, and that monetization can be removed from the whole channel." } },
+        { "@type": "Question", "name": "Can a channel with AI-generated content be monetized?", "acceptedAnswer": { "@type": "Answer", "text": "AI use alone is not the issue. YouTube's page names as allowed uses of AI editing your own script and visualising a unique character and narrative you invented. It names as not allowed AI-generated content made with generic or unoriginal templates, and AI personas presented as human experts on health, legal, finance or politics." } },
+        { "@type": "Question", "name": "Can a series reuse the same intro and outro?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, if the bulk of each video differs. YouTube lists the same intro and outro across videos, and a character or review series where each video has its own storyline, focus or concept, as allowed. Videos where characters repeat the same situation with the same outcome are listed as not allowed." } },
+        { "@type": "Question", "name": "Does changing thumbnails or titles fix a repetitive channel?", "acceptedAnswer": { "@type": "Answer", "text": "There is no evidence that it does. The policy concerns the substance of the videos, so varying thumbnail layouts or title formulas on videos that are otherwise copies does not change the underlying problem. Varying script structure, adding original research or perspective, and giving each episode its own storyline do." } },
+        { "@type": "Question", "name": "How long do I have to appeal a YouTube Partner Program suspension?", "acceptedAnswer": { "@type": "Answer", "text": "YouTube's help page says to appeal within 21 days of a suspension, that it responds within 14 days, and that a successful appeal re-admits the channel within 30 days. If you are rejected or suspended, you can reapply 90 days after that date. Dates change, so confirm yours in the YouTube Studio monetization overview." } },
+        { "@type": "Question", "name": "Does the skill guarantee my channel will be monetized?", "acceptedAnswer": { "@type": "Answer", "text": "No. Nobody outside YouTube knows how a given review will go. The skill gives a rating with cited evidence and a fix plan, and it does not coach detection evasion." } }
+      ]
+    }
+  ]
+}
+</script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23201c17'/%3E%3Crect x='6' y='8' width='9' height='7' rx='1.5' fill='%23efe9dc'/%3E%3Crect x='17' y='8' width='9' height='7' rx='1.5' fill='%23efe9dc'/%3E%3Crect x='6' y='17' width='9' height='7' rx='1.5' fill='%23efe9dc'/%3E%3Crect x='17' y='17' width='9' height='7' rx='1.5' fill='%23e0502b'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -251,6 +304,22 @@ section{position:relative}
 .vs .bad li::before{content:"×";color:var(--stamp-ink);text-decoration:none;display:inline-block}
 .test{margin-top:2rem;font-family:var(--serif);font-style:italic;font-size:clamp(1.6rem,3.4vw,3rem);line-height:1.1;max-width:30ch}
 
+.more{display:inline-flex;gap:.5rem;align-items:center;margin-top:1.1rem;font-family:var(--mono);font-size:.74rem;letter-spacing:.07em;text-transform:uppercase;text-decoration:none;border-bottom:1px solid currentColor;align-self:flex-start;padding:.5rem 0;min-height:2.75rem}
+.more:hover{color:var(--stamp-ink)}
+
+/* ---------- FAQ ---------- */
+.faq{padding:clamp(5rem,11vw,9rem) 0;background:var(--paper-2);border-top:1px solid var(--rule)}
+.faq-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(2rem,6vw,6rem);align-items:start}
+@media (max-width:900px){.faq-grid{grid-template-columns:1fr}}
+.faq .lede a,.qa a{color:var(--stamp-ink);text-underline-offset:3px}
+.qa details{border-top:1px solid var(--ink);padding:0}
+.qa details:last-child{border-bottom:1px solid var(--ink)}
+.qa summary{list-style:none;cursor:pointer;padding:1.2rem 3rem 1.2rem 0;font-family:var(--serif);font-size:clamp(1.4rem,2.4vw,2rem);line-height:1.1;position:relative;min-height:2.75rem}
+.qa summary::-webkit-details-marker{display:none}
+.qa summary::after{content:"+";position:absolute;right:.2rem;top:50%;translate:0 -50%;font-family:var(--mono);font-size:1.4rem;transition:rotate .4s var(--ease)}
+.qa details[open] summary::after{rotate:45deg}
+.qa details p{margin:0 0 1.4rem;color:var(--ink-2);max-width:42rem}
+
 /* ---------- Guardrails ---------- */
 .guard{border-block:1px solid var(--ink);display:grid;grid-template-columns:repeat(3,1fr)}
 .guard div{padding:clamp(1.4rem,3vw,2.6rem) var(--pad);border-right:1px solid var(--ink)}
@@ -313,6 +382,7 @@ footer a{text-decoration:none;border-bottom:1px solid currentColor}
     <li><a class="l" href="#policy">Policy</a></li>
     <li><a class="l" href="#evidence">Evidence</a></li>
     <li><a class="l" href="#report">Report</a></li>
+    <li><a class="l" href="#faq">FAQ</a></li>
     <li><a class="l" href="#install">Install</a></li>
   </ul></nav>
 </header>
@@ -381,7 +451,7 @@ footer a{text-decoration:none;border-bottom:1px solid currentColor}
   <div class="wrap">
     <div class="sec-head">
       <div><span class="eyebrow">02 · What gets scored</span><h2 id="policy-h" style="margin-top:1.2rem">Four areas. <em>YouTube's own words.</em></h2></div>
-      <p class="src">Source: YouTube Help, channel monetization policies. Read 2026-12-29. Paraphrased; policy pages change.</p>
+      <p class="src">Source: <a href="https://support.google.com/youtube/answer/1311392" rel="noopener">YouTube Help, channel monetization policies</a>. Read 2026-12-29. Paraphrased; policy pages change.</p>
     </div>
     <div class="cards">
       <article class="card" data-tilt>
@@ -392,6 +462,7 @@ footer a{text-decoration:none;border-bottom:1px solid currentColor}
           <div class="ok"><h4>Allowed</h4><ul><li>Same intro and outro, if the bulk differs</li><li>Series where each video has its own storyline or concept</li></ul></div>
           <div class="no"><h4>Not allowed</h4><ul><li>Minimal variation between videos</li><li>Same situation, same outcome, every time</li><li>AI content built on generic templates</li></ul></div>
         </div>
+        <a class="more" href="policy/inauthentic-content.html">What is inauthentic content? <span aria-hidden="true">→</span></a>
       </article>
       <article class="card" data-tilt>
         <span class="num" aria-hidden="true">02</span>
@@ -401,6 +472,7 @@ footer a{text-decoration:none;border-bottom:1px solid currentColor}
           <div class="ok"><h4>Allowed</h4><ul><li>Commentary, critique, reaction with real input</li><li>Visibly substantive editing</li></ul></div>
           <div class="no"><h4>Not allowed</h4><ul><li>Clips with little or no narrative</li><li>Compilations and re-uploads</li><li>Reading out other people's text</li></ul></div>
         </div>
+        <a class="more" href="policy/reused-content.html">What counts as reused content? <span aria-hidden="true">→</span></a>
       </article>
       <article class="card" data-tilt>
         <span class="num" aria-hidden="true">03</span>
@@ -410,6 +482,7 @@ footer a{text-decoration:none;border-bottom:1px solid currentColor}
           <div class="ok"><h4>Allowed</h4><ul><li>AI to visualise a character you invented</li><li>AI to edit your own script</li></ul></div>
           <div class="no"><h4>Not allowed</h4><ul><li>Unrelated or inconsistent AI clips stitched together to shock</li></ul></div>
         </div>
+        <a class="more" href="policy/unsatisfying-content.html">What is unsatisfying content? <span aria-hidden="true">→</span></a>
       </article>
       <article class="card" data-tilt>
         <span class="num" aria-hidden="true">04</span>
@@ -419,6 +492,7 @@ footer a{text-decoration:none;border-bottom:1px solid currentColor}
           <div class="ok"><h4>Fine</h4><ul><li>AI narration of facts, stories, entertainment</li></ul></div>
           <div class="no"><h4>Not allowed</h4><ul><li>An AI "doctor" or AI financial adviser</li></ul></div>
         </div>
+        <a class="more" href="policy/ai-personas.html">Are AI personas allowed? <span aria-hidden="true">→</span></a>
       </article>
     </div>
     <div class="risk" aria-label="Each area is rated Low, Medium or High with cited evidence" style="margin-top:1.8rem;align-items:center"><span class="chip l">Low</span><span class="chip m">Medium</span><span class="chip h">High</span><span class="mono" style="color:var(--ink-2);margin-left:.6rem">Every rating cites evidence</span></div>
@@ -437,7 +511,15 @@ footer a{text-decoration:none;border-bottom:1px solid currentColor}
         <div class="t-inf" role="listitem"><b>B</b><span>Inferred</span><p>Plausible from patents, interviews or experience. Never confirmed by YouTube.</p></div>
         <div class="t-unp" role="listitem"><b>C</b><span>Unproven</span><p>Sold as fact with nothing to back it.</p></div>
       </div>
-      <div class="claims" id="claims"></div>
+      <div class="claims" id="claims">
+        <button class="claim" type="button" aria-expanded="false" aria-controls="res0"><q>Channels are judged as a whole, not video by video.</q><span class="tap">Tap to reveal the tier</span><span class="res" id="res0"><span class="tag off">Official</span><span>The policy page frames it at channel level, and says monetization can be removed from the entire channel.</span></span></button>
+        <button class="claim" type="button" aria-expanded="false" aria-controls="res1"><q>A series may reuse the same intro and outro.</q><span class="tap">Tap to reveal the tier</span><span class="res" id="res1"><span class="tag off">Official</span><span>Allowed when the bulk of each video differs.</span></span></button>
+        <button class="claim" type="button" aria-expanded="false" aria-controls="res2"><q>Using AI to edit your own script is an allowed use.</q><span class="tap">Tap to reveal the tier</span><span class="res" id="res2"><span class="tag off">Official</span><span>The page lists it by name, alongside visualising a character you invented.</span></span></button>
+        <button class="claim" type="button" aria-expanded="false" aria-controls="res3"><q>A machine flags channels first, then a person decides.</q><span class="tap">Tap to reveal the tier</span><span class="res" id="res3"><span class="tag inf">Inferred</span><span>Plausible for a platform this size and hinted at in interviews. The pipeline is not published.</span></span></button>
+        <button class="claim" type="button" aria-expanded="false" aria-controls="res4"><q>Reviewers are mostly outside contractors.</q><span class="tap">Tap to reveal the tier</span><span class="res" id="res4"><span class="tag inf">Inferred</span><span>Contractors were disclosed for moderation in general. For monetization review it is unconfirmed.</span></span></button>
+        <button class="claim" type="button" aria-expanded="false" aria-controls="res5"><q>The reviewer sees a confidence score like 0.71.</q><span class="tap">Tap to reveal the tier</span><span class="res" id="res5"><span class="tag unp">Unproven</span><span>It comes from a mockup built off a patent. A patent shows an idea, not what is deployed.</span></span></button>
+        <button class="claim" type="button" aria-expanded="false" aria-controls="res6"><q>Rotating thumbnail colours fixes a templated channel.</q><span class="tap">Tap to reveal the tier</span><span class="res" id="res6"><span class="tag unp">Unproven</span><span>No evidence, and the policy is about substance. Harmless habit, not a fix.</span></span></button>
+      </div>
     </div>
   </div>
 </section>
@@ -514,6 +596,27 @@ footer a{text-decoration:none;border-bottom:1px solid currentColor}
   </div>
 </section>
 
+<!-- ================= FAQ ================= -->
+<section class="faq" id="faq" aria-labelledby="faq-h">
+  <div class="wrap faq-grid">
+    <div>
+      <span class="eyebrow">07 · Questions</span>
+      <h2 id="faq-h" style="margin-top:1.2rem">Straight <em>answers.</em></h2>
+      <p class="lede" style="margin-top:1.4rem">The short versions, with YouTube's own pages as the source. Policy pages change, so confirm anything that matters in <a href="https://support.google.com/youtube/answer/1311392" rel="noopener">YouTube Help</a> and your Studio dashboard.</p>
+    </div>
+    <div class="qa">
+      <details open><summary>What is the youtube-channel-review skill?</summary><p>It is a free, open-source Claude skill that reviews a YouTube channel the way a monetization reviewer reads it, as one body of work. It scores four policy areas (generic or repetitive content, reused content, unsatisfying content, and AI personas on sensitive topics), labels every claim Official, Inferred or Unproven, and returns a risk rating, a fix plan and an appeal kit.</p></details>
+      <details><summary>What does YouTube mean by inauthentic content?</summary><p>On 15 July 2025 YouTube renamed its repetitious content policy to inauthentic content, calling it a minor clarification that it covers content that is repetitive or mass-produced. YouTube's page describes it as content that looks made with a template, or that feels repetitive after several videos in a row from the same channel. <a href="policy/inauthentic-content.html">Read the full explainer</a>.</p></details>
+      <details><summary>Does YouTube judge monetization per video or per channel?</summary><p>The monetization policies are framed at channel level. YouTube says reviewers cannot check every video and may focus on the channel's main theme, most-viewed and newest videos, share of watch time, metadata and About section, and that monetization can be removed from the whole channel.</p></details>
+      <details><summary>Can a channel with AI-generated content be monetized?</summary><p>AI use alone is not the issue. YouTube's page names as allowed uses of AI editing your own script and visualising a unique character and narrative you invented. It names as not allowed AI-generated content made with generic or unoriginal templates, and AI personas presented as human experts on health, legal, finance or politics. <a href="policy/ai-personas.html">More on AI personas</a>.</p></details>
+      <details><summary>Can a series reuse the same intro and outro?</summary><p>Yes, if the bulk of each video differs. YouTube lists the same intro and outro across videos, and a character or review series where each video has its own storyline, focus or concept, as allowed. Videos where characters repeat the same situation with the same outcome are listed as not allowed.</p></details>
+      <details><summary>Does changing thumbnails or titles fix a repetitive channel?</summary><p>There is no evidence that it does. The policy concerns the substance of the videos, so varying thumbnail layouts or title formulas on videos that are otherwise copies does not change the underlying problem. Varying script structure, adding original research or perspective, and giving each episode its own storyline do.</p></details>
+      <details><summary>How long do I have to appeal a YouTube Partner Program suspension?</summary><p>YouTube's help page says to appeal within 21 days of a suspension, that it responds within 14 days, and that a successful appeal re-admits the channel within 30 days. If you are rejected or suspended, you can reapply 90 days after that date. Dates change, so confirm yours in the YouTube Studio monetization overview. Source: <a href="https://support.google.com/youtube/answer/9564590" rel="noopener">YouTube Help, appeals</a>.</p></details>
+      <details><summary>Does the skill guarantee my channel will be monetized?</summary><p>No. Nobody outside YouTube knows how a given review will go. The skill gives a rating with cited evidence and a fix plan, and it does not coach detection evasion.</p></details>
+    </div>
+  </div>
+</section>
+
 <!-- ================= GUARDRAILS ================= -->
 <div class="guard">
   <div><h3>No evasion coaching</h3><p>It will not help a channel look different to a detector while staying the same underneath.</p></div>
@@ -524,7 +627,7 @@ footer a{text-decoration:none;border-bottom:1px solid currentColor}
 <!-- ================= INSTALL ================= -->
 <section class="install" id="install" aria-labelledby="inst-h">
   <div class="wrap">
-    <span class="eyebrow" style="color:var(--ink)">07 · Install</span>
+    <span class="eyebrow" style="color:var(--ink)">08 · Install</span>
     <h2 id="inst-h" style="margin-top:1.2rem">Two <em>commands.</em></h2>
     <p class="lede" style="margin-top:1.4rem">In Claude Code, add the marketplace, then install the plugin. Then ask: "review my YouTube channel @handle."</p>
     <div class="term">
@@ -542,7 +645,7 @@ footer a{text-decoration:none;border-bottom:1px solid currentColor}
 
 <footer>
   <span>MIT · made by <a href="https://github.com/mouradsme" rel="noopener">mouradsme</a></span>
-  <span>Policy facts: YouTube Help, read 2026-12-29. Re-check before you rely on them.</span>
+  <span>Policy facts: <a href="https://support.google.com/youtube/answer/1311392" rel="noopener">YouTube Help</a>, read 2026-12-29. Re-check before you rely on them.</span>
 </footer>
 
 <script>
@@ -767,18 +870,7 @@ $$('[data-tilt]').forEach(el => {
 
 /* ====================== Claims sorter ====================== */
 (() => {
-  const claims = [
-    ['Channels are judged as a whole, not video by video.', 'off', 'The policy page frames it at channel level, and says monetization can be removed from the entire channel.'],
-    ['A series may reuse the same intro and outro.', 'off', 'Allowed when the bulk of each video differs.'],
-    ['Using AI to edit your own script is an allowed use.', 'off', 'The page lists it by name, alongside visualising a character you invented.'],
-    ['A machine flags channels first, then a person decides.', 'inf', 'Plausible for a platform this size and hinted at in interviews. The pipeline is not published.'],
-    ['Reviewers are mostly outside contractors.', 'inf', 'Contractors were disclosed for moderation in general. For monetization review it is unconfirmed.'],
-    ['The reviewer sees a confidence score like 0.71.', 'unp', 'It comes from a mockup built off a patent. A patent shows an idea, not what is deployed.'],
-    ['Rotating thumbnail colours fixes a templated channel.', 'unp', 'No evidence, and the policy is about substance. Harmless habit, not a fix.']
-  ];
-  const names = { off: 'Official', inf: 'Inferred', unp: 'Unproven' };
   const box = $('#claims');
-  box.innerHTML = claims.map((c, i) => `<button class="claim" type="button" aria-expanded="false" aria-controls="res${i}"><q>${c[0]}</q><span class="tap">Tap to reveal the tier</span><span class="res" id="res${i}"><span class="tag ${c[1]}">${names[c[1]]}</span><span>${c[2]}</span></span></button>`).join('');
   box.addEventListener('click', e => { const b = e.target.closest('.claim'); if (b) b.setAttribute('aria-expanded', b.getAttribute('aria-expanded') !== 'true'); });
 })();
 

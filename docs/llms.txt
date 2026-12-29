@@ -1,0 +1,19 @@
+# youtube-channel-review
+
+> A free, open-source Claude skill that reviews a YouTube channel the way a monetization reviewer reads it, as one body of work. It scores four policy areas, labels every claim Official, Inferred or Unproven, and returns a risk rating, a fix plan and an appeal kit. It gives no guarantees and does not coach detection evasion.
+
+Policy facts come from YouTube's own help pages, paraphrased and last checked 2026-12-29. Confirm anything important on the live pages.
+
+## Explainers
+- [What is “inauthentic content” on YouTube?](https://mouradsme.github.io/youtube-channel-review/policy/inauthentic-content.html): Inauthentic content is YouTube's name for repetitive or mass-produced content that cannot be monetized.
+- [What counts as reused content on YouTube?](https://mouradsme.github.io/youtube-channel-review/policy/reused-content.html): Reused content is material that is mainly someone else's, such as clips, compilations, reactions or re-uploads.
+- [What is “unsatisfying or off-putting” content on YouTube?](https://mouradsme.github.io/youtube-channel-review/policy/unsatisfying-content.html): Unsatisfying or off-putting content is a monetization-policy area aimed at videos that exist to surprise or shock rather than to tell or teach something coherent, such as unrelated or inconsistent AI clips stitched together.
+- [Are AI personas allowed on monetized YouTube channels?](https://mouradsme.github.io/youtube-channel-review/policy/ai-personas.html): Not when they pose as human experts on sensitive topics.
+
+## Project
+- [Home](https://mouradsme.github.io/youtube-channel-review/): what the skill does, how it works, FAQ
+- [Source and install instructions](https://github.com/mouradsme/youtube-channel-review): GitHub repository, MIT licence
+
+## Official sources
+- [YouTube channel monetization policies](https://support.google.com/youtube/answer/1311392)
+- [Appeal a YouTube Partner Program suspension or rejection](https://support.google.com/youtube/answer/9564590)
