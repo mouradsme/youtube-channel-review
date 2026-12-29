@@ -1,0 +1,17 @@
+{
+  "name": "youtube-channel-review",
+  "owner": { "name": "mouradsme" },
+  "metadata": {
+    "description": "A Claude skill that audits a YouTube channel against YouTube's monetization policies."
+  },
+  "plugins": [
+    {
+      "name": "youtube-channel-review",
+      "source": "./plugins/youtube-channel-review",
+      "description": "Audit a YouTube channel against YouTube's monetization policies (inauthentic/repetitive, reused, off-putting content, AI personas), with a risk rating, a fix plan and an appeal kit.",
+      "version": "0.1.0",
+      "license": "MIT",
+      "keywords": ["youtube", "monetization", "channel-audit", "inauthentic-content", "appeal"]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "youtube-channel-review",
+  "description": "Audit a YouTube channel against YouTube's monetization policies, with a risk rating, a fix plan and an appeal kit.",
+  "version": "0.1.0",
+  "author": { "name": "mouradsme" },
+  "license": "MIT",
+  "keywords": ["youtube", "monetization", "channel-audit", "inauthentic-content", "appeal"]
+}
