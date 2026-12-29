@@ -1,5 +1,7 @@
 # youtube-channel-review
 
+**Live page: https://mouradsme.github.io/youtube-channel-review/**
+
 A Claude skill that reviews a YouTube channel the way a channel-level monetization reviewer would, then gives a risk rating, a fix plan and an appeal kit.
 
 YouTube judges monetization **per channel, not per video**. This skill scores a channel against YouTube's own published policy areas:
